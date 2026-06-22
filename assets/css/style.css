@@ -1,0 +1,31 @@
+.spinner{ 
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      position: fixed;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+}
+
+
+.card{
+     border-radius: 20px;
+} 
+
+.card{ 
+      transition: all .4s linear;
+}
+
+.card:hover{   
+       transform: scale(1.05);
+}
+
+
+.card-header h4{ 
+           text-overflow: ellipsis;
+           overflow: hidden;
+           white-space: nowrap;
+}
